@@ -1,16 +1,20 @@
-## Hi there 👋
+# Happe
 
-<!--
-**happe77/happe77** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Currently building a private cross-generational Counter-Strike network/project focused on people who helped shape the game and its surrounding communities over the years.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Interests
+- Community infrastructure
+- SourceMod / AMXX culture
+- Pawn scripting
+- Mapping & workshop ecosystems
+- Game communities
+- Game modding
+- Preservation projects
+- Web / HTML
+- UI/HUD customization
+- Server infrastructure
+- Plugin development
+- Texture & skin editing
+ 
+## Current Focus
+Building connections between influential people across different generations of Counter-Strike.
